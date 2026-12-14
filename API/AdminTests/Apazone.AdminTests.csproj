@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+ <PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net10.0</TargetFramework></PropertyGroup>
+ <ItemGroup><ProjectReference Include="../Apazone/Apazone.csproj"/><PackageReference Include="Microsoft.AspNetCore.Mvc.Testing" Version="10.0.16"/></ItemGroup>
+ <ItemGroup><AssemblyAttribute Include="Microsoft.AspNetCore.Mvc.Testing.WebApplicationFactoryContentRootAttribute"><_Parameter1>Apazone, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</_Parameter1><_Parameter2>$(MSBuildProjectDirectory)/../Apazone</_Parameter2><_Parameter3>Apazone.csproj</_Parameter3><_Parameter4>0</_Parameter4></AssemblyAttribute></ItemGroup>
+</Project>

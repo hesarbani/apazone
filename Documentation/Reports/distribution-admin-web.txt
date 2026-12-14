@@ -1,0 +1,19 @@
+PASS: Standalone root redirects to admin
+PASS: Developer console absent on admin host
+PASS: Developer auth API absent on admin host
+PASS: Production login is Persian RTL
+PASS: HTML scripts use the request CSP nonce
+PASS: Production CSP disallows eval, inline execution and framing
+PASS: Admin page never cached
+PASS: Framework branding header disabled
+PASS: Admin page denies framing
+PASS: CSP nonce changes per request
+PASS: Admin session proxy returns anonymous CSRF session
+PASS: Admin data remains protected through Next proxy
+PASS: Dynamic protected shell renders: /admin
+PASS: Dynamic protected shell renders: /admin/users
+PASS: Dynamic protected shell renders: /admin/publishers
+PASS: Dynamic protected shell renders: /admin/apps
+PASS: Dynamic protected shell renders: /admin/audit
+PASS: Dynamic protected shell renders: /admin/security
+RESULT: 18 production admin web checks passed

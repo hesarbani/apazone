@@ -1,0 +1,27 @@
+PASS: SQL readiness through web proxy
+PASS: Anonymous session
+PASS: Anonymous publisher API rejected
+PASS: Registration requires CSRF
+PASS: Development registration
+PASS: Incorrect password rejected
+PASS: Cookie sign-in
+PASS: Authenticated session
+PASS: Regular signup cannot grant Admin role
+PASS: Workspace persisted through HTTP
+PASS: Authenticated writes require CSRF
+PASS: Draft creation
+PASS: Read includes ETag
+PASS: HTTP pagination bound enforced
+PASS: HTTP duplicate identity rejected
+PASS: Missing required field returns validation error
+PASS: Unknown platform rejected through HTTP
+PASS: Edit requires If-Match
+PASS: Optimistic HTTP edit
+PASS: Stale HTTP edit rejected
+PASS: Second tenant registration
+PASS: Second tenant sign-in
+PASS: Cross-tenant HTTP access rejected
+PASS: Public API does not expose draft
+PASS: Session sign-out
+PASS: Signed-out cookie cannot access publisher data
+RESULT: 26 HTTP checks passed. Isolated DEMO users and draft retained in the development database.

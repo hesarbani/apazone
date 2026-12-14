@@ -1,0 +1,23 @@
+PASS: Publisher name validation
+PASS: App identity validation
+PASS: Unknown platform rejected
+PASS: Title length validation
+PASS: Domain has no persistence or web dependency
+PASS: Application dependency direction
+PASS: Initial migration applied to real SQL Server
+PASS: Publisher membership isolation
+PASS: SQL Server rowversion generated
+PASS: Cross-tenant collection blocked
+PASS: Nested cross-tenant resource blocked
+PASS: Global platform identity uniqueness
+PASS: Persisted edit changes concurrency token
+PASS: Stale edit rejected
+PASS: Draft never appears in public catalog
+PASS: Dashboard derived from persisted state
+PASS: Create and edit append outbox records
+PASS: Publisher and app changes audited
+PASS: Analyst can read scoped apps
+PASS: Analyst cannot write
+PASS: Search filters persisted apps
+PASS: Invalid pagination rejected
+RESULT: 22 checks passed against Apazone_Test_aa2c2146792c453f9c097c33319adef4

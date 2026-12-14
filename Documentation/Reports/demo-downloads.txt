@@ -1,0 +1,38 @@
+PASS: Anonymous catalog is available
+PASS: Exactly 30 owner-requested demo listings exist
+PASS: Every sample is explicitly a published demo
+PASS: Anonymous PNG download matches checksum: ir.apazone.demo.sample30
+PASS: Anonymous PNG download matches checksum: ir.apazone.demo.sample29
+PASS: Anonymous PNG download matches checksum: ir.apazone.demo.sample28
+PASS: Anonymous PNG download matches checksum: ir.apazone.demo.sample27
+PASS: Anonymous PNG download matches checksum: ir.apazone.demo.sample26
+PASS: Anonymous PNG download matches checksum: ir.apazone.demo.sample25
+PASS: Anonymous PNG download matches checksum: ir.apazone.demo.sample24
+PASS: Anonymous PNG download matches checksum: ir.apazone.demo.sample23
+PASS: Anonymous PNG download matches checksum: ir.apazone.demo.sample22
+PASS: Anonymous PNG download matches checksum: ir.apazone.demo.sample21
+PASS: Anonymous PNG download matches checksum: ir.apazone.demo.sample20
+PASS: Anonymous PNG download matches checksum: ir.apazone.demo.sample19
+PASS: Anonymous PNG download matches checksum: ir.apazone.demo.sample18
+PASS: Anonymous PNG download matches checksum: ir.apazone.demo.sample17
+PASS: Anonymous PNG download matches checksum: ir.apazone.demo.sample16
+PASS: Anonymous PNG download matches checksum: ir.apazone.demo.sample15
+PASS: Anonymous PNG download matches checksum: ir.apazone.demo.sample14
+PASS: Anonymous PNG download matches checksum: ir.apazone.demo.sample13
+PASS: Anonymous PNG download matches checksum: ir.apazone.demo.sample12
+PASS: Anonymous PNG download matches checksum: ir.apazone.demo.sample11
+PASS: Anonymous PNG download matches checksum: ir.apazone.demo.sample10
+PASS: Anonymous PNG download matches checksum: ir.apazone.demo.sample09
+PASS: Anonymous PNG download matches checksum: ir.apazone.demo.sample08
+PASS: Anonymous PNG download matches checksum: ir.apazone.demo.sample07
+PASS: Anonymous PNG download matches checksum: ir.apazone.demo.sample06
+PASS: Anonymous PNG download matches checksum: ir.apazone.demo.sample05
+PASS: Anonymous PNG download matches checksum: ir.apazone.demo.sample04
+PASS: Anonymous PNG download matches checksum: ir.apazone.demo.sample03
+PASS: Anonymous PNG download matches checksum: ir.apazone.demo.sample02
+PASS: Anonymous PNG download matches checksum: ir.apazone.demo.sample01
+PASS: Demo entries have distinct identities and pages
+PASS: Anonymous details page renders real metadata and download navigation
+PASS: Anonymous download page labels the PNG and exposes the public download action
+PASS: Unknown download target is not exposed
+RESULT: 37 live anonymous catalog/download checks passed

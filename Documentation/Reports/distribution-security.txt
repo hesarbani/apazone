@@ -1,0 +1,96 @@
+PASS: Seed role Admin
+PASS: Seed role UserAdmin
+PASS: Seed role Moderator
+PASS: Seed role Auditor
+PASS: Anonymous administrator access rejected
+PASS: Login requires CSRF
+PASS: Ordinary account cannot enroll as admin
+PASS: Standard developer login is available
+PASS: Developer admin role cookie cannot bypass separate MFA
+PASS: Password grants enrollment only: testroot
+PASS: Enrollment cannot access admin data: testroot
+PASS: Username-only administrator must supply email before MFA setup
+PASS: MFA enrollment succeeds: testroot
+PASS: Unique recovery codes: testroot
+PASS: Consumed authenticator code cannot be replayed
+PASS: Unused recovery code can reauthenticate
+PASS: Recovery code can only be used once
+PASS: Admin can read actual dashboard
+PASS: Authenticator key is encrypted at rest
+PASS: Recovery secrets are not stored as plaintext
+PASS: Anonymous cannot upload store artifacts
+PASS: Artifact uploads enforce CSRF
+PASS: Invalid PNG content rejected
+PASS: Installers fail closed when scanner is unconfigured
+PASS: Development demo PNG uploads into private storage
+PASS: Server computes artifact SHA-256
+PASS: Administrator publishes uploaded demo atomically
+PASS: Curated publication cannot be assigned to another tenant with the same publisher name
+PASS: Publication replay does not duplicate apps or releases
+PASS: Anonymous detail labels demo and hides private artifact identifiers
+PASS: Anonymous download serves an attachment
+PASS: Anonymous download bytes match uploaded checksum
+PASS: Download entity tag is the immutable artifact checksum
+PASS: Downloads support byte ranges and resume
+PASS: Resume with a mismatched ETag returns the full current file
+PASS: Release revocation requires If-Match
+PASS: Stale publication update rejected
+PASS: Administrator can revoke publication
+PASS: Revoked app and download immediately disappear for anonymous visitors
+PASS: Non-HTTPS or internal download targets are rejected
+PASS: Approved external source redirects without server-side URL fetching
+PASS: Publication audit is atomic and emitted once
+PASS: Download counter records requests, not fabricated successful installs
+PASS: A revoked app can publish a replacement release with its current version
+PASS: Replacement preserves history and exactly one active release
+PASS: Old MFA cannot perform sensitive writes
+PASS: Admin creates ordinary user
+PASS: Created users receive no privileges or email verification
+PASS: Same idempotency key returns original result
+PASS: Conflicting idempotent request rejected
+PASS: If-Match required for user changes
+PASS: Disable account succeeds
+PASS: Stale concurrency stamp rejected
+PASS: Reactivation uses latest concurrency stamp
+PASS: Self role change blocked
+PASS: Idempotent replay emits exactly one audit record
+PASS: Passwords excluded from administrator audit
+PASS: SQL blocks audit UPDATE
+PASS: SQL blocks audit DELETE
+PASS: Authentication rate limit sends Retry-After
+PASS: UserAdmin can list users through CQRS permission behavior
+PASS: UserAdmin cannot grant privileged roles
+PASS: UserAdmin cannot read audit
+PASS: UserAdmin cannot disable platform staff
+PASS: UserAdmin can suspend ordinary account
+PASS: Moderator can inspect apps
+PASS: Moderator cannot publish or upload store artifacts
+PASS: Moderator cannot inspect user identities
+PASS: Moderator cannot mutate users
+PASS: Auditor can inspect persisted audit
+PASS: Auditor cannot mutate users
+PASS: Root can assign platform role
+PASS: Role changes immediately rotate security stamp
+PASS: Existing role survives additional grant without EF duplicate tracking
+PASS: Session revocation changes concurrency token
+PASS: Invalid pagination rejected
+PASS: Actor stamp rechecked after invalidation
+PASS: Serialized mutations reject concurrent stale write
+PASS: Security stamp invalidates an existing administrator cookie immediately
+PASS: Explicit development override allows password-only admin login
+PASS: Development password-only cookie can access admin portal
+PASS: Development override retains role permissions
+PASS: Development reauthentication accepts password without factor
+PASS: Password-only session is never labeled MFA
+PASS: Production hides demo pages and download targets
+PASS: Production catalog excludes all demo listings
+PASS: Production rejects file storage equal to its public application root
+PASS: Production rejects demo uploads even for an operator
+PASS: Production hides Swagger
+PASS: Production readiness validates SQL and migrations
+PASS: Production antiforgery cookie is Secure and HttpOnly
+PASS: Production permits confirmed staff to begin MFA enrollment
+PASS: Production ignores password-only override and still requires MFA
+PASS: Production admin cookies enforce Secure, HttpOnly, SameSite Strict
+PASS: Admin login never creates a developer session
+RESULT: 95 administrator security checks passed on isolated SQL Server database
